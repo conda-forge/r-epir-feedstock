@@ -1,4 +1,4 @@
-{% set version = "3.0.2" %}
+{% set version = "3.0.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/epiR_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/epiR/epiR_{{ version }}.tar.gz
-  sha256: 06c2accedbbf078b2619627696012630d00c23c60b202894ad042684f64a5eea
+  sha256: fed2ed603336a94bac9aafbb29ff1ecf8f6269847834ff54dbb42523dadb1db4
 
 build:
   number: 0
