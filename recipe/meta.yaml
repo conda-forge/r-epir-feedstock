@@ -3,7 +3,7 @@
 
 package:
   name: r-epir
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 06c2accedbbf078b2619627696012630d00c23c60b202894ad042684f64a5eea
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
